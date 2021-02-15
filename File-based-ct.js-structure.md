@@ -6,7 +6,7 @@ The spec is mostly inspired by Unreal Engine 4.
 
 ## Questions and issues
 
-### Parametrized events for types
+### Parametrized events for types ([#215](https://github.com/ct-js/ct-js/issues/215))
 
 How to store parametrized events for types? (e.g. collision with a particular type, where that type is a parameter set by a user)
 
