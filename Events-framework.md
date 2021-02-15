@@ -25,3 +25,7 @@ Before the new events system is implemented, the only events are:
 They are added to every new type.
 
 When the new events system is implemented, these four events are still present but are not added automatically.
+
+# Declaration files for module-provided and built-in events
+
+TODO when the file-based system is fully implemented.
