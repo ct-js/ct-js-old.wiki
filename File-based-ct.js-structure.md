@@ -62,6 +62,7 @@ So, we are at the root of a project. What we can see?
 *   `scripts` — for custom libraries and code pieces
 *   `package.json` — the one that is used in npm. This one has all the dependencies listed, as well as authoring metadata.
 *   `project.yaml` — settings, version, notes, palette. See the `IProject` TS interface.
+*   `project.recovery.yaml` — an optional file that gets created in background every five minutes and gets deleted on manual saving.
 *   `actions.yaml`
 *   `splash.png`
 *   `.gitignore` — should be created with a project or we will see repos with node_modules uploaded to GitHub.
