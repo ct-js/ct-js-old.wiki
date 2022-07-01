@@ -1,3 +1,5 @@
+This is a spec which was not implemented (at least yet) • • • It does not reflect the current state of ct.js
+
 Automatically converted from a Google Document. Can be partially broken.
 
 The spec is mostly inspired by Unreal Engine 4.
